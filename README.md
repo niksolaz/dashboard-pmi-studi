@@ -59,6 +59,12 @@ export function useClientiRepo(): ClientiRepository {
 
 Le interfacce sono in `app/services/repositories/types.ts`.
 
+## Licenza
+
+Rilasciato sotto licenza [Apache 2.0](LICENSE) — © 2026 Nicola Solazzo.
+Il copyright resta dell'autore: chi riusa il codice deve mantenere l'attribuzione
+(file `NOTICE`) e dichiarare le modifiche apportate.
+
 ## Documentazione
 
 - `docs/DESIGN_SYSTEM.md` — token, componenti, pattern UI

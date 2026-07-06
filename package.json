@@ -1,6 +1,8 @@
 {
   "name": "dashboard-pmi-studi",
   "private": true,
+  "license": "Apache-2.0",
+  "author": "Nicola Solazzo <solazzo.nicola@gmail.com>",
   "type": "module",
   "scripts": {
     "dev": "nuxt dev",
